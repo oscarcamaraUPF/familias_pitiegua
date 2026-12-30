@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Familias de Pitiegua y Villanueva del Rosario</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="Árbol genealógico interactivo de una familia de Pitiegua (Salamanca) y Villanueva del Rosario (Málaga). Se toca una persona y el árbol se centra en ella con padres, abuelos, hermanos, pareja e hijos. Tiene buscador, lista de apellidos, preguntas abiertas y un botón para enviar lo que se sepa por WhatsApp. No muestra datos de personas vivas. Family tree, genealogy, village.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Alegreya:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161412);--ink:light-dark(#231d14,#f3eee6);--soft:light-dark(#625849,#bcb0a0);--line:light-dark(#a89b87,#6b6153);--field:light-dark(#f4eddf,#211d18);--card:light-dark(#fff,#2d2822);
+--p:light-dark(#7d4e07,#e0a83e);--o:light-dark(#1d5c86,#6db3e0);--m:var(--o);--on:light-dark(#fff,#0f1411);--band:#1b4a6b;--hill:#8a5a0c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+header,.more{padding:20px max(3vw,16px);max-width:1400px;margin:auto}
+h1{font-size:clamp(30px,4vw,42px);line-height:1.05;margin:0 0 4px;font-weight:800}
+h2{font-size:28px;line-height:1.1;margin:12px 0 18px;font-weight:800}
+h3{font-size:20px;margin:0 0 4px}
+p{margin:0 0 10px;max-width:70ch}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;position:relative}
+button,input{font:inherit;color:inherit}
+.tools button,.lines button{min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);cursor:pointer;font-weight:700}
+.tools button:disabled{opacity:.45;cursor:default}
+#q{min-height:44px;flex:1 1 220px;max-width:380px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--card)}
+:focus-visible{outline:3px solid var(--m);outline-offset:2px}
+#res{position:absolute;top:50px;right:0;left:0;max-width:520px;margin-left:auto;background:var(--card);border:1.5px solid var(--line);border-radius:8px;max-height:340px;overflow:auto;z-index:5;box-shadow:0 8px 24px #0003}
+#res button{display:block;width:100%;text-align:left;border:0;border-radius:0;background:none;font-weight:500;padding:8px 14px;min-height:44px}
+#res button:hover,#res button:focus{background:var(--field)}
+#res small,#res p{color:var(--soft);font-size:15px}#res p{padding:12px 14px;margin:0}
+#stage{background:var(--field);overflow:auto;position:relative}
+#in{position:relative;margin:auto}
+#in svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#in path{fill:none;stroke:var(--line);stroke-width:2}
+.card{position:absolute;left:0;top:0;width:132px;height:86px;padding:6px 6px 5px;border:0;border-top:5px solid var(--k);border-radius:7px;background:var(--card);box-shadow:0 1px 4px #0003;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.12;text-align:center;transition:transform .45s ease,opacity .3s}
+.card:hover{box-shadow:0 0 0 2px var(--k)}
+.card b{font-size:17px;font-weight:800;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card span{font-size:15px}.card i{font-style:normal;font-size:14px;color:var(--soft)}
+.card.now{background:var(--k);color:var(--on)}.card.now i{color:inherit}
+.card.no{background:var(--field);border:2px dashed var(--line);box-shadow:none;cursor:default;color:var(--soft)}
+.card.hyp:not(.now){border:2px dashed var(--k);border-top-width:5px}
+.card em{position:absolute;bottom:-9px;right:-5px;background:var(--k);color:var(--on);font-style:normal;font-size:13px;font-weight:700;border-radius:9px;padding:1px 7px}
+.tag{position:absolute;font-size:15px;color:var(--soft);white-space:nowrap;left:0;top:0}
+#info{padding:16px max(3vw,16px);max-width:1400px;margin:auto;min-height:92px}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:var(--soft)}
+.key span::before{content:"";display:inline-block;width:20px;height:5px;border-radius:2px;background:var(--k);margin-right:7px;vertical-align:4px}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.lines article{border-top:6px solid var(--k);padding-top:12px}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+
+.band{background:var(--band);color:#fff;position:relative;overflow:hidden}
+.band header{padding-bottom:84px;position:relative;z-index:1}
+.band h1{font-family:Alegreya,Georgia,serif;font-size:clamp(36px,5.5vw,56px);margin-bottom:8px}
+.band p{font-size:19px;max-width:56ch}
+.band svg{position:absolute;left:0;bottom:-1px;width:100%;height:120px}
+.bar{padding:14px max(3vw,16px);max-width:1400px;margin:auto}.bar .tools{margin:0}
+h2{font-family:Alegreya,Georgia,serif}
+#info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px 48px;padding-block:22px}
+#info h3{font-size:24px}#mis{color:var(--o);font-weight:700}
+.key{margin-top:14px}.key .d::before{height:12px;background:none;border:2px dashed var(--p);vertical-align:-1px}
+form{display:grid;gap:8px;align-content:start}form b{font-size:19px}
+textarea,#me{font:inherit;color:inherit;width:100%;border:1.5px solid var(--line);border-radius:8px;background:var(--card);padding:10px 14px;min-height:44px}
+textarea{min-height:92px;resize:vertical}
+.send{display:flex;flex-wrap:wrap;gap:10px}
+.send a,.send button{min-height:44px;padding:9px 18px;border-radius:8px;font-weight:700;cursor:pointer;text-decoration:none;border:1.5px solid var(--p);background:none;color:var(--ink)}
+.send a{background:var(--p);color:var(--on)}.send .off{opacity:.45;pointer-events:none}
+small{color:var(--soft);font-size:15px}
+.more{padding-block:26px}.alt{background:var(--field)}
+.names{display:flex;flex-wrap:wrap;gap:10px}
+.names button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--p);color:var(--on);font-weight:700;cursor:pointer}
+.lines{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.lines article{border:0;padding:0;display:flex;flex-direction:column;align-items:flex-start}.lines p{flex:1}
+#res{color:var(--ink)}
+</style></head><body>
+<div class="band"><header><h1>Familias de Pitiegua y Villanueva del Rosario</h1>
+<p>Los García y los Sánchez de Salamanca, y los Rico y los Villodres de Málaga: 34 personas desde 1817, con datos de archivos y recuerdos de la familia. Está a medias: busca a los tuyos y cuéntanos lo que falta.</p></header>
+<svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#c98f2b" d="M0 70Q300 40 620 62T1200 50V120H0Z"/><path fill="#9c6812" d="M0 98Q360 74 700 92T1200 82V120H0Z"/></svg></div>
+<noscript><p style="padding:20px;font-size:20px;font-weight:700">Esta vista previa no puede mostrar el árbol. Guarda el archivo y ábrelo con un navegador, como Chrome. En iPhone es mejor abrirlo en un ordenador.</p></noscript>
+<div class="bar"><div class="tools"><button id="back" disabled>Atrás</button><button id="home">Inicio</button><input id="q" type="search" placeholder="Busca un nombre o apellido" aria-label="Busca un nombre o apellido" autocomplete="off"><div id="res" hidden></div></div></div>
+<div id="stage"><div id="in"></div></div>
+<div id="info"><div aria-live="polite"><h3 id="nm"></h3><p id="tx"></p><p id="mis"></p><p><small id="fam"></small></p>
+<div class="key"><span style="--k:var(--p)">Familia de Pitiegua</span><span style="--k:var(--o)">Familia de Villanueva del Rosario</span><span class="d">Parentesco sin confirmar</span></div></div>
+<form id="f"><label for="msg"><b>¿Sabes algo de <span id="who"></span>?</b></label>
+<textarea id="msg" placeholder="Padres, hermanos, mote, oficio, fechas, dónde vivía, una corrección…"></textarea>
+<label for="me">Tu nombre</label><input id="me" autocomplete="name">
+<div class="send"><a id="wa" href="https://wa.me/" target="_blank" rel="noopener">Enviar por WhatsApp</a><button type="button" id="cp">Copiar el mensaje</button></div>
+<small id="st" role="status">Al pulsar WhatsApp, elige a quien te ha pasado este árbol y dale a enviar. La página no guarda ni envía nada por sí sola.</small></form></div>
+<div class="alt"><section class="more"><h2>Busca tu apellido</h2><div class="names" id="s"></div></section></div>
+<section class="more"><h2>Preguntas para la familia</h2><div class="lines" id="l"></div></section>
+<div class="alt"><section class="more"><h2>De dónde salen los datos</h2><p>De los recuerdos de la familia, de los libros de bautismo y el censo electoral de 1932 de Pitiegua, y de árboles de FamilySearch. Los datos más antiguos vienen de árboles de otras personas y no se han comprobado con un documento, así que puede haber errores.</p><p>No se muestran las personas vivas ni aquellas de las que no sabemos si viven. Si ves algo que no debería estar aquí, dilo y se quita.</p></section></div>
+<script>{
+// personas: [nombre, apellidos, fechas, sexo, grupo]; familias: [[padres],[hijos]]
+const D={"P":{
+"I0000":["Lope", "Rico Villodres", "†", "M", "o"],
+"I0001":["Loli", "Villodres", "†", "F", "o"],
+"I0098":["Cayetano", "García Juanes", "1879 †", "M", "p"],
+"I0099":["Polonia", "García Juanes", "1878 †", "F", "p"],
+"I0100":["Eleuterio", "Sánchez Velasco", "1878–1941", "M", "p"],
+"I0101":["María Consuelo", "García Velasco", "1882–1953", "F", "p"],
+"I500008":["Francisco", "Rico Villodres", "1945–2014", "M", "o"],
+"V1":["Persona viva", "", "", "F", "p"],
+"I500034":["Vitoriano", "García García", "†", "M", "p"],
+"I500035":["Teresa", "Sánchez García", "†", "F", "p"],
+"I500112":["Gabriel", "Rico", "†", "M", "o"],
+"I500113":["Primitiva", "Villodres", "†", "F", "o"],
+"I500119":["Lope", "Rico Villodres", "†", "M", "o"],
+"I0294":["Josefa", "García García", "1905 †", "F", "p"],
+"I0295":["Patricio", "García García", "c. 1909 †", "M", "p"],
+"I0296":["Tiburcio", "García García", "1913–2000", "M", "p"],
+"I0297":["Arsenio", "García García", "c. 1906 †", "M", "p"],
+"I0298":["José", "García", "†", "M", "p"],
+"I0299":["Victoriana", "Juanes", "†", "F", "p"],
+"I0300":["Patricio", "García", "†", "M", "p"],
+"I0301":["Victoria", "Juanes", "†", "F", "p"],
+"I0302":["Catalina", "Rodrigo", "†", "F", "p"],
+"I0303":["Juana", "Fernández Sánchez", "†", "F", "p"],
+"I0304":["Francisco", "Sánchez Juanes", "1841–1916", "M", "p"],
+"I0305":["Cipriana", "Velasco Fernández", "1845–1879", "F", "p"],
+"I0306":["José Luis", "Sánchez García", "1905–1991", "M", "p"],
+"I0307":["Antonio", "Sánchez de Dios", "1817–1880", "M", "p"],
+"I0308":["Clara", "Juanes Sánchez", "† 1882", "F", "p"],
+"I0309":["Alfonsa", "Velasco Fernández", "c. 1859 †", "F", "p"],
+"I0310":["Pilar", "Prieto Cañedo", "1905–1967", "F", "p"],
+"I0311":["Ángela", "Sánchez Prieto", "1933–2022", "F", "p"],
+"I0312":["Manuela", "García Juanes", "c. 1876 †", "F", "p"],
+"I0313":["Perpetua", "García García", "c. 1903 †", "F", "p"],
+"I0315":["Agapita", "García Rodrigo", "† 2025", "F", "p"],
+"I0316":["Josefa", "García Fernández", "†", "F", "p"]},
+"F":[
+[["I0000", "I0001"], ["I500112"]],
+[["I0098", "I0099"], ["I0294", "I0295", "I0296", "I0297", "I500034"]],
+[["I0298", "I0299"], ["I0098"]],
+[["I0300", "I0301"], ["I0312", "I0099"]],
+[["I0297", "I0313"], []],
+[["I0295", "I0302"], ["I0315"]],
+[["I0296", "I0303"], ["I0316"]],
+[["I0100", "I0101"], ["I0306", "I500035"]],
+[["I0304", "I0305"], ["I0100"]],
+[["I0307", "I0308"], ["I0304"]],
+[["I0309"], ["I0101"]],
+[["I0306", "I0310"], ["I0311"]],
+[["I500008", "V1"], []],
+[["I500034", "I500035"], ["V1"]],
+[["I500112", "I500113"], ["I500008", "I500119"]]]};
+const NOTE={
+"I500034": "Nació en Pitiegua (Salamanca), hijo de Cayetano y Polonia, según los libros de bautismo. Debió de nacer entre finales de 1910 y 1913.",
+"I500035": "De Pitiegua (Salamanca), hija de Eleuterio y Consuelo.",
+"I0098": "Labrador de Pitiegua. En el censo electoral de 1932 tiene 53 años y vive en la calle Salamanca. Los nombres de sus padres vienen de FamilySearch y falta un acta que los confirme.",
+"I0099": "De Pitiegua. En el censo electoral de 1932 tiene 54 años y vive en la calle Salamanca, como Cayetano. Los nombres de sus padres vienen de FamilySearch y falta un acta que los confirme.",
+"I0100": "Labrador. Nació en Pitiegua el 31 de agosto de 1878 y murió allí el 8 de noviembre de 1941, según FamilySearch. En el censo electoral de 1932 tiene 54 años.",
+"I0101": "En la familia la llaman Consuelo. En el censo electoral de 1932 tiene 50 años y vive en la misma calle que Eleuterio.",
+"I0296": "Hermano pequeño de Vitoriano. Los libros de bautismo confirman que era hijo de Cayetano y Polonia.",
+"I0303": "Mujer de Tiburcio.",
+"I0316": "La hija mayor de Tiburcio y Juana.",
+"I0295": "Hermano pequeño de Vitoriano, según la familia. FamilySearch dice que nació en 1909, pero entonces sería mayor que él.",
+"I0302": "Mujer de Patricio.",
+"I0315": "Hija de Patricio y Catalina.",
+"I0297": "El tío Arsenio, casado con Perpetua. En el censo de 1932 hay dos hombres con este nombre en la calle Sol, de 25 y 26 años, y no sabemos cuál de los dos es.",
+"I0313": "Mujer del tío Arsenio. En el censo electoral de 1932 tiene 29 años y vive en la calle Sol.",
+"I0294": "Según FamilySearch era hermana de Vitoriano. No es seguro: en 1932, quien lleva este nombre vive en la calle Sol y no con Cayetano y Polonia.",
+"I0312": "Hermana de Polonia, según la familia. En el censo electoral de 1932 tiene 56 años y vive en la calle Ángel.",
+"I0298": "Padre de Cayetano. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0299": "Madre de Cayetano. Quizá era pariente de Victoria Juanes, la madre de Polonia. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0300": "Padre de Polonia y Manuela. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0301": "Madre de Polonia y Manuela. Quizá era pariente de Victoriana Juanes, la madre de Cayetano. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0304": "Padre de Eleuterio. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0305": "Madre de Eleuterio. Quizá era hermana de Alfonsa, la madre de Consuelo, porque llevan los mismos apellidos. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0307": "Padre de Francisco y la persona más antigua de este árbol. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0308": "Madre de Francisco. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0309": "Madre de Consuelo. Seguramente es la Alfonsa Velasco Fernández del censo de 1932, que tiene 73 años. Quizá era hermana de Cipriana, la madre de Eleuterio. Falta un acta que lo confirme.",
+"I0306": "Hermano de Teresa, casado con Pilar Prieto. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0310": "Mujer de José Luis Sánchez García. El dato viene de un árbol de FamilySearch y falta un acta que lo confirme.",
+"I0311": "Hija de José Luis y Pilar. Nació en Pitiegua el 25 de junio de 1933 y murió en Valencia el 6 de junio de 2022, según FamilySearch.",
+"I500008": "Paco. Nació en Villanueva del Rosario (Málaga) el 7 de febrero de 1945. Venía de un cortijo del pueblo.",
+"I500112": "De Villanueva del Rosario (Málaga). Creemos que era hijo de otro Lope Rico, pero falta confirmarlo.",
+"I500113": "De Villanueva del Rosario (Málaga). No sabemos quiénes eran sus padres ni su segundo apellido.",
+"I500119": "Hermano de Paco. Creemos que un abuelo suyo también se llamaba Lope.",
+"I0000": "Abuelo de Paco, según recuerda la familia. Falta confirmarlo: su mujer y la de su nieto Lope aparecen con el mismo nombre, Loli, y quizá hay una confusión.",
+"I0001": "Abuela de Paco, según recuerda la familia. Falta confirmarlo."
+};
+const ASK=[
+[
+"I500034",
+"¿Qué día nació Vitoriano?",
+"Sabemos que fue en Pitiegua, entre finales de 1910 y 1913. ¿Alguien recuerda su cumpleaños o cuándo murió?"
+],
+[
+"I500035",
+"¿Teresa tenía más hermanos?",
+"Solo conocemos a José Luis. Tampoco sabemos cuándo nació ella."
+],
+[
+"I0099",
+"¿Cayetano y Polonia eran parientes?",
+"Los dos eran García Juanes, y sus madres se llamaban Victoriana y Victoria Juanes. Quizá eran primos."
+],
+[
+"I0305",
+"¿Cipriana y Alfonsa eran hermanas?",
+"Las dos eran Velasco Fernández. Si lo eran, Eleuterio y Consuelo eran primos hermanos."
+],
+[
+"I0295",
+"¿Patricio era mayor o menor que Vitoriano?",
+"La familia dice que era menor, pero FamilySearch lo hace nacer en 1909."
+],
+[
+"I0294",
+"¿Vitoriano tenía una hermana Josefa?",
+"Aparece en FamilySearch, nacida en 1905. Podría ser de otra familia García García."
+],
+[
+"I500113",
+"¿Cómo se llamaban los padres de Primitiva?",
+"Es lo que más nos falta de la familia de Villanueva del Rosario."
+],
+[
+"I500112",
+"¿Gabriel tenía hermanos?",
+"No conocemos a ninguno, ni sabemos cuándo nació ni cómo se llamaba el cortijo."
+],
+[
+"I0000",
+"¿El abuelo de Paco se llamaba Lope?",
+"¿Y su mujer se llamaba Loli, o ese era el nombre de la mujer de su nieto?"
+]
+];
+const HYP=new Set([
+"I0000",
+"I0001",
+"I0294"
+]),NAMES=[
+"García",
+"Sánchez",
+"Juanes",
+"Villodres",
+"Rico",
+"Fernández",
+"Velasco",
+"Prieto",
+"Rodrigo",
+"Cañedo",
+"Dios"
+],HID={
+"I500112": 3,
+"I0296": 2,
+"I500034": 8,
+"I0303": 2,
+"I0316": 3,
+"I500035": 8,
+"I0311": 1,
+"I500008": 6,
+"V1": 11,
+"I500113": 3,
+"I500119": 4
+};
+const P=D.P,F=D.F,ME='I500034',W=148,H=138,CW=132,CH=86,$=i=>document.getElementById(i);
+const up={},sib={},down={};
+for(const i in P){up[i]=[];sib[i]=[];down[i]=[]}
+const add=(a,x)=>{if(!a.includes(x))a.push(x)};
+for(const [p,c] of F){for(const x of c){if(!up[x].length)up[x]=[...p];c.forEach(y=>y!=x&&add(sib[x],y))}for(const x of p)down[x].push([p.find(y=>y!=x),c])}
+const kids=i=>down[i].flatMap(f=>f[1]),mates=i=>down[i].map(f=>f[0]).filter((x,k,a)=>x&&a.indexOf(x)==k);
+const near=i=>[...new Set([...up[i],...sib[i],...mates(i),...kids(i)])];
+const anc=new Set([ME]);for(const x of anc)up[x].forEach(y=>anc.add(y));
+const full=i=>[P[i][0],P[i][1]].filter(Boolean).join(' ')||'Sin nombre';
+const drafts={};
+let cur=ME,past=[];const els={};
+const split=n=>{const a=[];for(let k=0;k<n;k++)a.push((k%2?1:-1)*(.5+Math.floor(k/2)));return a.sort((x,y)=>x-y)};
+function draw(first){
+ const w=$('stage').clientWidth,cap=Math.max(4,Math.floor((w-24)/W/2)*2),lim=w>1180?3:2,pos={},ghost=[],tags=[],L=[];
+ const line=(...q)=>L.push(q);
+ const ch=[...new Set(kids(cur))],ms=mates(cur),sb=sib[cur].filter(x=>!up[cur].includes(x)&&!ch.includes(x)&&!ms.includes(x));
+ const deep=(i,d)=>d<lim&&(up[i].length||anc.has(i))?1+Math.max(0,...up[i].map(x=>deep(x,d+1))):0;
+ const n=deep(cur,0),wrap=sb.length>Math.max(3,cap-2-ms.length),sr=wrap?Math.ceil(sb.length/cap):0;
+ const fy=0;pos[cur]=[0,fy];
+ ms.forEach((x,k)=>{pos[x]=[k+1,fy];line([k,fy],[k+1,fy],'h')});
+ const top=fy-(sr+1); // fila dels pares
+ if(sb.length){
+  if(wrap)for(let r=0;r<sr;r++){const row=sb.slice(r*cap,r*cap+cap);split(row.length).forEach((x,k)=>{pos[row[k]]=[x,fy-sr+r]})}
+  else{const right=Math.min(Math.floor(sb.length/2),Math.max(0,cap/2-ms.length-1));sb.forEach((x,k)=>{const lft=sb.length-right;pos[x]=[k<lft?k-lft:ms.length+1+k-lft,fy]})}
+  if(n==0)for(const x of sb)line([0,top+.5],pos[x],'v');
+  else for(const x of sb)line([0,top],pos[x],'v');
+  if(n==0)line([0,top+.5],[0,fy],'v');
+ }
+ (function rise(i,x,y,d){
+  if(d>=n)return;const s=2**(n-d-1)/2;let pr=up[i];
+  if(!pr.length&&!anc.has(i))return;
+  const o=[null,null];for(const q of pr)o[P[q][3]=='F'&&!o[1]?1:o[0]?1:0]=q;
+  const yy=d?y-1:top;line([x,yy],[x,y],'v');line([x-s,yy],[x+s,yy],'h');
+  o.forEach((q,k)=>{const a=x+(k?s:-s);if(q&&!pos[q]){pos[q]=[a,yy];rise(q,a,yy,d+1)}else ghost.push([a,yy])});
+ })(cur,0,fy,0);
+ let mid=ms.length?.5:0;
+ for(let r=0;r*cap<ch.length;r++){const row=ch.slice(r*cap,r*cap+cap),one=ch.length<=cap,xs=one?row.map((_,k)=>k-(row.length-1)/2):split(row.length);
+  row.forEach((x,k)=>{if(!pos[x]){pos[x]=[mid+xs[k],fy+1+r];line([mid,fy,1],pos[x],'v')}})}
+ const all=[...Object.values(pos),...ghost],x0=Math.min(...all.map(a=>a[0])),x1=Math.max(...all.map(a=>a[0])),y0=Math.min(...all.map(a=>a[1])),y1=Math.max(...all.map(a=>a[1]));
+ const tw=Math.max(w,(x1-x0+1)*W+24),th=(y1-y0)*H+CH+52,ox=tw/2-(x0+x1)/2*W,X=a=>ox+a*W,Y=a=>26+(a-y0)*H;
+ const box=$('in');box.style.cssText=`width:${tw}px;height:${th}px`;
+ const path=L.map(([a,b,t])=>{const x=X(a[0]),y=Y(a[1])+CH/2,u=X(b[0]),v=Y(b[1]);
+  if(t=='h')return`M${x} ${y}H${u}`;
+  const g=v-(H-CH)/2;return`M${x} ${y}V${g}H${u}V${v}`}).join('');
+ box.querySelectorAll('svg,.no').forEach(e=>e.remove());
+ box.insertAdjacentHTML('afterbegin',`<svg><path d="${path}"/></svg>`);
+ for(const i in els)if(!pos[i]){els[i].remove();delete els[i]}
+ const seen=new Set(Object.keys(pos));
+ for(const i in pos){let e=els[i];const nw=!e;
+  if(nw){e=els[i]=document.createElement('button');e.className='card';e.dataset.i=i;for(const t of['b','span','i','em'])e.append(document.createElement(t));e.onclick=()=>go(i)}
+  const [g,s,d,,k]=P[i],q=e.children,m=near(i).filter(x=>!seen.has(x)).length;
+  q[0].textContent=g||'Sin nombre';q[1].textContent=s;q[2].textContent=d;q[3].textContent='+'+m;q[3].hidden=!m;
+  e.style.setProperty('--k',`var(--${k})`);e.classList.toggle('now',i==cur);e.classList.toggle('hyp',HYP.has(i));
+  if(i==cur)e.setAttribute('aria-current','true');else e.removeAttribute('aria-current');
+  e.setAttribute('aria-label',full(i)+(d?', '+d:'')+(m?`, ${m} familiares más`:''));
+  const T=`translate(${X(pos[i][0])-CW/2}px,${Y(pos[i][1])}px)`;
+  if(nw){e.style.opacity=0;e.style.transform=T;box.append(e);requestAnimationFrame(()=>e.style.opacity=1)}else e.style.transform=T;
+ }
+ for(const[a,b]of ghost){const e=document.createElement('div');e.className='card no';e.textContent='Falta el nombre';e.style.transform=`translate(${X(a)-CW/2}px,${Y(b)}px)`;e.style.transition='none';box.append(e)}
+ $('stage').scrollTo({left:X(0)-w/2,behavior:first||matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+ $('nm').textContent=full(cur)+(P[cur][2]?' · '+P[cur][2]:'');
+ const c=(k,a,b)=>k?`${k} ${k>1?b:a}`:'',v=cur[0]=='V';
+ const ns=up[cur].length,t=[ns==1?'padre o madre':ns?'padres':'',c(sb.length,'hermano o hermana','hermanos'),c(ms.length,'pareja','parejas'),c(ch.length,'hijo o hija','hijos')].filter(Boolean).join(', ');
+ $('tx').textContent=v?'No mostramos los datos de las personas vivas.':NOTE[cur]||'';
+ $('fam').textContent=(t?`En el árbol: ${t}.`:'Todavía no tiene familia en el árbol.')+(HID[cur]?` Además hay ${HID[cur]==1?'un familiar que no mostramos porque vive o puede vivir':HID[cur]+' familiares que no mostramos porque viven o pueden vivir'}.`:'');
+ const y=P[cur][2],mis=[!ns&&'quiénes eran sus padres',!/^(c\. )?\d/.test(y)&&'cuándo nació',!/\S\s+\S/.test(P[cur][1])&&'sus dos apellidos'].filter(Boolean);
+ $('mis').textContent=v||!mis.length?'':'Nos falta saber '+mis.join(', ').replace(/, ([^,]*)$/,' y $1')+'.';
+ $('who').textContent=v?'esta familia':full(cur);$('msg').value=drafts[cur]||'';ready();
+ $('back').disabled=!past.length;
+}
+function go(i,b){if(i==cur)return;if(!b)past.push(cur);cur=i;draw();try{history.replaceState(null,'','#'+i)}catch{}}
+
+const text=()=>{const m=$('msg').value.trim(),n=$('me').value.trim(),v=cur[0]=='V';return `Árbol de Pitiegua y Villanueva. Sobre ${v?'la familia de una persona viva':full(cur)}${P[cur][2]?' ('+P[cur][2]+')':''} [${cur}]: ${m}${n?'\n\nSoy '+n+'.':''}`};
+function ready(){const e=!$('msg').value.trim();$('wa').classList.toggle('off',e);$('wa').tabIndex=e?-1:0;$('wa').setAttribute('aria-disabled',e);$('cp').disabled=e;$('cp').classList.toggle('off',e);$('wa').href='https://wa.me/?text='+encodeURIComponent(text())}
+const save=()=>self.claude?.hot?.snapshot(()=>({cur,drafts,me:$('me').value}));
+$('msg').oninput=()=>{drafts[cur]=$('msg').value;ready();save()};$('me').oninput=()=>{ready();save()};
+$('f').onsubmit=e=>e.preventDefault();
+$('cp').onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(text());ok=true}catch{const a=document.createElement('textarea');a.value=text();document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch{}a.remove()}$('st').textContent=ok?'Copiado. Pégalo en un mensaje a quien te ha pasado este árbol.':'No se ha podido copiar. Selecciona el texto y cópialo a mano.'};
+$('back').onclick=()=>{if(past.length)go(past.pop(),1)};
+$('home').onclick=()=>go(ME);
+const flat=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const hide=()=>{$('res').hidden=true};
+$('q').oninput=()=>{const v=flat($('q').value.trim()).split(/\s+/).filter(Boolean),r=$('res');r.replaceChildren();r.hidden=!v.length;if(!v.length)return;
+ const f=Object.keys(P).filter(i=>i[0]!='V'&&v.every(x=>(' '+flat(full(i))).includes(' '+x))).sort((a,b)=>full(a).localeCompare(full(b),'es'));
+ const p=document.createElement('p');p.textContent=f.length?f.length+(f.length>1?' personas':' persona'):'No tenemos a nadie con ese nombre. Si vive, no se muestra; si falta, cuéntanoslo.';r.append(p);
+ for(const i of f){const b=document.createElement('button'),s=document.createElement('small'),nv=a=>a.filter(x=>x[0]!='V').map(x=>P[x][0]).filter(Boolean),pa=nv(up[i]).join(' y '),mt=nv(mates(i)).join(', ');
+  b.type='button';b.textContent=full(i)+' ';s.textContent=[P[i][2],pa&&'padres: '+pa,mt&&'pareja: '+mt].filter(Boolean).join(' · ');b.append(s);b.onclick=()=>{$('q').value='';hide();go(i)};r.append(b)}};
+$('q').onkeydown=e=>{if(e.key=='Enter'){$('res').querySelector('button')?.click()}if(e.key=='Escape')hide()};
+document.addEventListener('click',e=>{if(!e.target.closest('.tools,#s'))hide()});
+$('s').innerHTML=NAMES.map(n=>`<button type="button">${n}</button>`).join('');
+$('s').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('q').value=b.textContent;$('q').oninput();$('q').scrollIntoView({block:'start'});$('q').focus({preventScroll:true})};
+$('l').innerHTML=ASK.map(([i,t,a])=>`<article><h3>${t}</h3><p>${a}</p><button type="button" data-go="${i}">Ver en el árbol</button></article>`).join('');
+$('l').onclick=e=>{const i=e.target.dataset.go;if(i){go(i);$('stage').scrollIntoView({block:'start'})}};
+const at=()=>{const i=location.hash.slice(1);return P[i]?i:''};
+addEventListener('hashchange',()=>{const i=at();if(i)go(i)});
+const start=d=>{Object.assign(drafts,d.drafts);$('me').value=d.me||'';cur=P[d.cur]?d.cur:at()||ME;let lw=0;const ro=new ResizeObserver(()=>{const w=$('stage').clientWidth;if(w!=lw){lw=w;draw(true)}});ro.observe($('stage'))};
+self.claude?.hot?.ready?self.claude.hot.ready(start):start(self.claude?.hot?.data??{});
+}</script></body></html>
